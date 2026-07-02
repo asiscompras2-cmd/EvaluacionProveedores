@@ -1,0 +1,20 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1782839083332,
+      "tag": "0000_tricky_hellfire_club",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1782839216215,
+      "tag": "0001_youthful_proemial_gods",
+      "breakpoints": true
+    }
+  ]
+}
